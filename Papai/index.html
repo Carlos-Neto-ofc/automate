@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automação</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="circ"></div>
+<form action="salvar.php" method="POST" enctype="multipart/form-data">
+<span class="text1"></span>
+    <textarea name="mensagem" class="text"></textarea>
+
+    <span class="number1"></span>
+    <input name="telefone" class="number" inputmode="numeric" id="number">
+<input type="file" name="arquivo" id="arquivo" accept="image/*, video/*" disabled style="opacity: 0;">
+<label for="arquivo" disabled style="opacity: 0;">
+    <img src="CLipe.png" alt="">
+<img src="Arquive.png" alt="">
+</label>
+<span class="date1"></span>
+<input type="text" name="data" maxlength="10" id="data-envio">
+
+<span class="hour1"></span>
+<input type="text" name="hora" maxlength="5
+" id="hora-envio">
+
+<button type="submit">COncluir</button>
+</form>
+<script src="script.js"></script>
+</body>
+</html>

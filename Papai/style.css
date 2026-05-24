@@ -1,0 +1,301 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+background-color: rgb(0, 0, 20);
+display: flex;
+justify-content: center;
+align-items: center;
+height: 90vh;
+overflow-y: hidden;
+}
+*{
+    overflow-y: hidden;
+}
+form{
+    width: 500px;
+    height:900px;
+    background-color: rgba(255,255,255, 0.02);
+backdrop-filter: blur(75px);
+border-radius: 40px;
+position: absolute;
+-webkit-backdrop-filter: blur(75px);
+display: flex;
+justify-content: center;
+top: 20px;
+}
+.circ{
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(blue, rgb(0, 0, 20));
+border-radius: 50%;
+filter: blur(125px);
+position: absolute;
+z-index: -1;
+}
+.text{
+    width: 283px;
+height: 100px;
+position: absolute;
+background-color: rgba(255,255,255, 0.05);
+border: none;
+border-radius: 20px;
+top: 110px;
+caret-color: transparent;
+color: rgba(255,255,255, 0.6);
+font-family: 'Inter';
+outline: none;
+padding-left: 10px;
+overflow-x: hidden;
+resize: none;
+padding-top: 20px;
+padding-right: 10px;
+transition: background-color .3s ease-in-out;
+
+}
+.text:focus{
+    background-color: rgba(255,255,255, 0.13);
+}
+.text1{
+     color: white;
+     font-family: 'Inter',sans-serif;
+     position: absolute;
+     left: 99px;
+     top: 60px;
+     background-color: rgba(255,255,255, 0.06);
+width: 304px;
+text-align: center;
+height: 172px;
+border-radius: 20px;
+}
+.text1::after{
+content: "Texto:";
+position: absolute;
+top: 12px;
+color: rgba(255,255,255, 0.39);
+left: 130px;
+pointer-events: none;
+}
+.number{
+    width: 283px;
+height: 10px;
+position: absolute;
+background-color: rgba(255,255,255, 0.05);
+border: none;
+border-radius: 20px;
+top: 332px;
+caret-color: rgba(255,255,255, 0.6);
+color: rgba(255,255,255, 0.6);
+font-family: 'Inter';
+outline: none;
+padding-left: 10px;
+overflow-x: hidden;
+resize: none;
+padding-top: 20px;
+padding-right: 10px;
+caret-color: transparent;
+transition: background-color .3s ease-in-out;
+text-align: center;
+padding-bottom: 20px;
+}
+.number:focus{
+    background-color: rgba(255,255,255, 0.13);
+}
+.number1{
+     color: white;
+     font-family: 'Inter',sans-serif;
+     position: absolute;
+     left: 99px;
+     top: 284px;
+     background-color: rgba(255,255,255, 0.06);
+width: 304px;
+text-align: center;
+height: 100px;
+border-radius: 20px;
+}
+.number1::after{
+content: "N° de telefone do contato:";
+position: absolute;
+top: 12px;
+color: rgba(255,255,255, 0.39);
+left: 0px;
+pointer-events: none;
+width: 300px;
+}
+::selection{
+    background-color: rgba(255,255,255, 0.06);
+}
+label{
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255,255,255, 0.05);
+position: absolute;
+
+top: 180px;
+border-radius: 10px;
+left: 350px;
+cursor:pointer;
+}
+img[src="CLipe.png"]{
+    width: 26px;
+    position: absolute;
+    transform: rotate(135deg);
+   -webkit-mask-image: url('CLipe.png');
+    mask-image: url('CLipe.png');
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-position: center;
+    mask-position: center;
+    background-color: rgba(255,255,255, 0.3); 
+    object-position: -9999px;
+left: 06px;
+top: 06px;
+}
+
+img[src="Arquive.png"]{
+        width: 26px;
+    position: absolute;
+    transform: rotate(135deg);
+   -webkit-mask-image: url('Arquive.png');
+    mask-image: url('Arquive.png');
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-position: center;
+    mask-position: center;
+    background-color: rgba(255,255,255, 0.3); 
+    object-position: -9999px;
+left: 06px;
+top: 06px;
+opacity: 0;
+}
+input[type="file"]{
+   display: none;
+
+}
+input[type="file"]:valid ~ label img[src="Arquive.png"]{
+opacity: 1;
+transform: rotate(0deg);
+}
+input[type="file"]:valid ~ label img[src="CLipe.png"]{
+opacity: 0;
+} 
+
+input[id="data-envio"]{
+    width: 283px;
+height: 10px;
+position: absolute;
+background-color: rgba(255,255,255, 0.05);
+border: none;
+border-radius: 20px;
+top: 492px;
+caret-color: rgba(255,255,255, 0.6);
+color: rgba(255,255,255, 0.6);
+font-family: 'Inter';
+outline: none;
+padding-left: 10px;
+overflow-x: hidden;
+resize: none;
+padding-top: 20px;
+padding-right: 10px;
+caret-color: transparent;
+transition: background-color .3s ease-in-out;
+text-align: center;
+padding-bottom: 20px;
+}
+input[type="text"]:focus{
+    background-color: rgba(255,255,255, 0.13);
+}
+.date1{
+     color: white;
+     font-family: 'Inter',sans-serif;
+     position: absolute;
+     left: 99px;
+     top: 443px;
+     background-color: rgba(255,255,255, 0.06);
+width: 304px;
+text-align: center;
+height: 100px;
+border-radius: 20px;
+}
+.date1::after{
+content: "Data de envio";
+position: absolute;
+top: 12px;
+color: rgba(255,255,255, 0.39);
+left: 0px;
+pointer-events: none;
+width: 300px;
+}
+input[type="text"]::-webkit-calendar-picker-indicator{
+filter: invert(1);
+}
+
+#hora-envio{
+    width: 283px;
+height: 10px;
+position: absolute;
+background-color: rgba(255,255,255, 0.05);
+border: none;
+border-radius: 20px;
+top: 632px;
+caret-color: rgba(255,255,255, 0.6);
+color: rgba(255,255,255, 0.6);
+font-family: 'Inter';
+outline: none;
+padding-left: 10px;
+overflow-x: hidden;
+resize: none;
+padding-top: 20px;
+padding-right: 10px;
+caret-color: transparent;
+transition: background-color .3s ease-in-out;
+text-align: center;
+padding-bottom: 20px;
+}
+#hora-envio:focus{
+    background-color: rgba(255,255,255, 0.13);
+}
+.hour1{
+     color: white;
+     font-family: 'Inter',sans-serif;
+     position: absolute;
+     left: 99px;
+     top: 583px;
+     background-color: rgba(255,255,255, 0.06);
+width: 304px;
+text-align: center;
+height: 100px;
+border-radius: 20px;
+}
+.hour1::after{
+content: "Hora de envio";
+position: absolute;
+top: 12px;
+color: rgba(255,255,255, 0.39);
+left: 0px;
+pointer-events: none;
+width: 300px;
+}
+button{
+    position: absolute;
+    border:none;
+    width: 300px;
+    height: 50px;
+    top: 760px;
+    background-color: rgb(15, 100, 255);
+color: white;
+text-transform: uppercase;
+font-weight: 700;
+font-size: 110%;
+font-family: 'Montserrat';
+border-radius: 10px;
+cursor: pointer;
+transition: background-color .3s ease-in-out, box-shadow .3s ease-in-out;
+box-shadow: 0 0 4px 0.5px rgb(15, 100, 255);
+}
+button:hover{
+background-color: rgb(15, 30, 255);
+box-shadow: 0 0 4px 0.5px rgb(15, 30, 255);
+}
